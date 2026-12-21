@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this model, please cite the article below."
+title: "Should I turn or should I go? Pedestrian walking model (NetLogo)"
+type: software
+license: MIT
+authors:
+  - family-names: Woźniak
+    given-names: Marcin
+    affiliation: "Adam Mickiewicz University, Poznań"
+  - family-names: Dzięcielski
+    given-names: Michał
+preferred-citation:
+  type: article
+  title: "Should I turn or should I go? Simulation of pedestrian behaviour in an urban environment"
+  authors:
+    - family-names: Woźniak
+      given-names: Marcin
+    - family-names: Dzięcielski
+      given-names: Michał
+  journal: "Journal of Simulation"
+  volume: 17
+  issue: 4
+  start: 462
+  end: 476
+  year: 2023
+  doi: 10.1080/17477778.2022.2029594
